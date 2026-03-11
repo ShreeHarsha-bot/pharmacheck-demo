@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { login } from '../lib/auth';
-import { Shield, Mail, Lock, FlaskConical, Truck, Pill } from 'lucide-react';
+import { Shield, Mail, Lock, FlaskConical, Truck, Pill, ArrowLeft } from 'lucide-react';
 
 const demoAccounts = [
   { label: 'Manufacturer', email: 'manufacturer@pharmacheck.com', icon: FlaskConical },

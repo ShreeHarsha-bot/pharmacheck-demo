@@ -1,6 +1,6 @@
-import { Navigate, useNavigate } from 'react-router-dom';
+import { Navigate, useNavigate, Link } from 'react-router-dom';
 import { getCurrentUser, logout } from '../lib/auth';
-import { Shield, LogOut, User } from 'lucide-react';
+import { Shield, LogOut, User, Home } from 'lucide-react';
 
 const roleBadgeColors = {
   manufacturer: 'bg-primary/20 text-primary',
