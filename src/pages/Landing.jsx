@@ -14,7 +14,7 @@ export default function Landing() {
       <header className="border-b border-border bg-card/50 backdrop-blur-xl sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Shield className="w-6 h-6 text-primary" />
+            <Shield className="w-6 h-6 text-primary hover:scale-105" />
             <span className="text-lg font-bold text-foreground">PharmaCheck</span>
           </div>
           <div className="flex items-center gap-3">
@@ -30,7 +30,7 @@ export default function Landing() {
 
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-24 text-center">
         <div className="animate-fade-in">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6 hover:scale-105">
             <CheckCircle className="w-4 h-4" /> Blockchain-Verified Supply Chain
           </div>
           <h1 className="text-4xl sm:text-6xl font-extrabold text-foreground leading-tight mb-6">
@@ -41,7 +41,7 @@ export default function Landing() {
             PharmaCheck tracks medicines from manufacturer to consumer using blockchain simulation. Verify authenticity instantly with NFC.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/verify" className="flex items-center gap-2 px-8 py-3.5 bg-primary text-primary-foreground font-semibold rounded-xl hover:opacity-90 transition-opacity text-lg glow-primary">
+            <Link to="/verify" className="flex items-center gap-2 px-8 py-3.5 bg-primary text-primary-foreground font-semibold rounded-xl hover:opacity-90 hover:bg-slate-100 transition-opacity text-lg glow-primary">
               <ScanLine className="w-5 h-5" /> Verify Medicine
             </Link>
             <Link to="/login" className="flex items-center gap-2 px-8 py-3.5 bg-secondary text-secondary-foreground font-semibold rounded-xl hover:bg-accent transition-colors text-lg">
@@ -55,7 +55,7 @@ export default function Landing() {
         <h2 className="text-2xl font-bold text-foreground text-center mb-12">Supply Chain Flow</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {steps.map((step, i) => (
-            <div key={step.label} className="relative bg-card border border-border rounded-xl p-6 text-center animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
+            <div key={step.label} className="relative bg-card border border-border rounded-xl p-6 text-center animate-fade-in hover:scale-105" style={{ animationDelay: `${i * 100}ms` }}>
               {i < steps.length - 1 && (
                 <div className="hidden lg:block absolute -right-3 top-1/2 -translate-y-1/2 z-10">
                   <ArrowRight className="w-6 h-6 text-primary/40" />
